@@ -1,17 +1,15 @@
 // Imports
-#import "@preview/brilliant-cv:2.0.2": cvSection, cvSkill, hBar
-#let metadata = toml("./metadata.toml")
-#let cvSection = cvSection.with(metadata: metadata, highlighted: false)
+#import "@preview/brilliant-cv:3.2.0": cv-section, cv-skill, h-bar
 
 
-#cvSection("Skills")
+#cv-section("Skills")
 
-#cvSkill(
+#cv-skill(
   type: [Programming],
-    info: [OCaml #hBar() C / C++ #hBar() F\# #hBar() Java #hBar() Scala #hBar() Haskell #hBar() Python #hBar() TypeScript],
+    info: [OCaml #h-bar() C / C++ #h-bar() F\# #h-bar() Java #h-bar() Scala #h-bar() Haskell #h-bar() Python #h-bar() TypeScript],
 )
 
-#cvSkill(
+#cv-skill(
     type: [Formal Methods],
-    info: [Dafny #hBar() Z3 #hBar() Coq #hBar() Lean #hBar() LLVM]
+    info: [Dafny #h-bar() Z3 #h-bar() Coq #h-bar() Lean #h-bar() LLVM]
 )

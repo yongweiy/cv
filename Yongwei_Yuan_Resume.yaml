@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.7/schema.json
+cv:
+  name: Yongwei Yuan
+  headline: "Publications cited 100+ times (Google Scholar)"
+  email: victoryuan1998@gmail.com
+  website: https://yongweiy.github.io
+  social_networks:
+    - network: LinkedIn
+      username: yongweiyuan
+    - network: GitHub
+      username: yongweiy
+  sections:
+    education:
+      - institution: Purdue University
+        area: Computer Science
+        degree: PhD Candidate (ABD)
+        start_date: 2020-08
+        end_date: present
+        location: West Lafayette, IN, USA
+        highlights:
+          - "Thesis in preparation: Trace-Guided Reasoning of Functional Programs"
+          - "Selected Courses: Compiling and Programming Systems (built *end-to-end compiler* for MiniScala), Neurosymbolic Program Synthesis"
+      - institution: University of Michigan
+        area: Computer Science
+        degree: BS
+        start_date: 2018-08
+        end_date: 2020-05
+        location: Ann Arbor, MI, USA
+        highlights:
+          - "Selected Courses: Operating System, Introduction to Machine Learning, Conversational Artificial Intelligence"
+      - institution: Shanghai Jiao Tong University
+        area: Electrical and Computer Engineering
+        degree: BS
+        start_date: 2016-09
+        end_date: 2020-05
+        location: Shanghai, China
+    experience:
+      - company: Annapurna Labs @Amazon
+        position: Compiler Engineer
+        start_date: 2025-10
+        end_date: present
+        location: Seattle, WA, USA
+        highlights:
+          - Building **agentic compiler tooling** for Trainium kernels — agents generate assembly-level kernel variants from production handwritten kernels, with compilation and performance measurement against the handwritten baselines
+          - Exploring **collective-communication** optimization approaches with the inference team — tensor-parallel within a device, expert-parallel across devices — for MoE inference on Trainium
+          - Compiler engineer on the **Neuron Kernel Interface (NKI)**, the kernel programming stack for AWS Trainium
+      - company: Automated Reasoning Group @Amazon
+        position: Applied Scientist Intern
+        start_date: 2023-05
+        end_date: 2023-08
+        location: Seattle, WA, USA
+        highlights:
+          - Architected and implemented **system-wide algorithmic optimization** for AWS IAM policy evaluation engine (1B calls/sec)
+          - Identified additional critical optimization opportunities through **comprehensive profiling** of evaluation engine patterns
+          - Verified all algorithmic enhancements with Dafny formal proofs, delivering a combined **10% performance gain** to the engine
+      - company: Automated Reasoning Group @Amazon
+        position: Applied Scientist Intern
+        start_date: 2022-05
+        end_date: 2022-08
+        location: Seattle, WA, USA
+        highlights:
+          - Formally verified the correctness of IP address parsing, a critical component of AWS IAM security infrastructure, using Dafny — including overcoming Dafny's bitvector reasoning limitations for **robust analysis** of IP address parsing
+          - Implemented Dafny-to-Java code generation for arithmetic operations, producing **idiomatic and efficient Java code**
+    publications:
+      - title: "[EXVERUS: Verus Proof Repair via Counterexample Reasoning](https://arxiv.org/abs/2603.25810)"
+        authors:
+          - Jun Yang
+          - Yuechun Sun
+          - Yi Wu
+          - Rodrigo Caridad
+          - Yongwei Yuan
+          - Jianan Yao
+          - Shan Lu
+          - Kexin Pei
+        date: "ICML'26"
+      - title: "[Formally Verified Cloud-Scale Authorization](https://doi.org/10.1109/ICSE55347.2025.00166)"
+        authors:
+          - Aleks Chakarov et al. *Contributed to the verification infrastructure and idiomatic efficient compilation to Java*
+        date: "ICSE'25"
+      - title: "[Derivative-Guided Symbolic Execution](https://doi.org/10.1145/3704886)"
+        authors:
+          - Yongwei Yuan
+          - Zhe Zhou
+          - Julia Belyakova
+          - Suresh Jagannathan
+        date: "POPL'25"
+      - title: "[Consolidating Smart Contracts with Behavioral Contracts](https://doi.org/10.1145/3656416)"
+        authors:
+          - Guannan Wei
+          - Danning Xie
+          - Wuqi Zhang
+          - Yongwei Yuan
+          - Zhuo Zhang
+        date: "PLDI'24"
+      - title: "[Live Pattern Matching with Typed Holes](https://doi.org/10.1145/3586048)"
+        authors:
+          - Yongwei Yuan
+          - Scott Guest
+          - Eric Griffis
+          - Hannah Potter
+          - David Moon
+          - Cyrus Omar
+        date: "OOPSLA'23"
+      - title: "[Trace-Guided Inductive Synthesis of Recursive Functional Programs](https://doi.org/10.1145/3591255)"
+        authors:
+          - Yongwei Yuan
+          - Arjun Radhakrishna
+          - Roopsha Samanta
+        date: "PLDI'23"
+    honors and awards:
+      - bullet: "**ICSE 2025 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: Merit Recognition Award 2024, Purdue University
+      - bullet: "**OOPSLA 2023 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: "**PLDI 2023 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: Honorable Mention, Mathematical Contest in Modeling 2017
+    skills:
+      - label: Programming
+        details: OCaml | C / C++ | F# | Java | Scala | Haskell | Python | TypeScript
+      - label: Formal Methods
+        details: Dafny | Z3 | Coq | Lean | LLVM
+      - label: ML Systems
+        details: NKI | Trainium | Collective Communication | Kernel Performance Analysis
+design:
+  theme: engineeringclassic
+  page:
+    size: us-letter
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in
+  typography:
+    font_size:
+      body: 9pt
+  colors:
+    links: rgb(0, 0, 0)
+  entries:
+    date_and_location_width: 3.4cm
+locale:
+  language: english
+settings:
+  bold_keywords:
+    - Yongwei Yuan

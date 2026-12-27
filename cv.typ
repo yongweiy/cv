@@ -1,5 +1,5 @@
 // Imports
-#import "@preview/brilliant-cv:2.0.5": cv
+#import "@preview/brilliant-cv:3.2.0": cv
 #let metadata = toml("./metadata.toml")
 #let importModules(modules) = {
   for module in modules {
@@ -10,10 +10,8 @@
 }
 
 #show: cv.with(
-  metadata, 
-  profilePhoto: image("./src/avatar.png")
+  metadata,
 )
-#v(-10pt,weak: true)
 #importModules((
   "education",
   "experience",

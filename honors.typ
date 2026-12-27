@@ -1,11 +1,8 @@
 // Imports
-#import "@preview/brilliant-cv:2.0.2": cvSection, cvEntry
-#let metadata = toml("./metadata.toml")
-#let cvSection = cvSection.with(metadata: metadata, highlighted: false)
-#let cvEntry = cvEntry.with(metadata: metadata)
+#import "@preview/brilliant-cv:3.2.0": cv-section
 
 
-#cvSection("Honors and Awards")
+#cv-section("Honors and Awards")
 
 #list(
     [*ICSE 2025 Distinguished Paper Award*, ACM SIGPLAN],

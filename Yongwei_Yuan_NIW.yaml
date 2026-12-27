@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.7/schema.json
+cv:
+  name: Yongwei Yuan
+  email: yuan311@purdue.edu
+  website: https://yongweiy.github.io
+  social_networks:
+    - network: LinkedIn
+      username: yongweiyuan
+    - network: GitHub
+      username: yongweiy
+  sections:
+    experience:
+      - company: Annapurna Labs @Amazon
+        position: Compiler Engineer
+        start_date: 2025-10
+        end_date: present
+        location: Cupertino, CA, USA
+        highlights:
+          - Working on the **Neuron Kernel Interface (NKI)** for AWS Trainium AI accelerators
+          - Designed and exposed **collective operations** (inter-chip communication primitives) from backend compiler/runtime
+          - Contributed to platform rewrite lifting tensor/access pattern logic into a **tracing-based framework**
+      - company: Automated Reasoning Group @Amazon
+        position: Applied Scientist Intern
+        start_date: 2023-05
+        end_date: 2023-08
+        location: Seattle, WA, USA
+        highlights:
+          - Architected and implemented **system-wide algorithmic optimization** for AWS IAM policy evaluation engine (1B calls/sec)
+          - Identified additional critical optimization opportunities through **comprehensive profiling** of evaluation engine patterns
+          - Verified all algorithmic enhancements with Dafny formal proofs, delivering a combined **10% performance gain** to the engine
+      - company: Automated Reasoning Group @Amazon
+        position: Applied Scientist Intern
+        start_date: 2022-05
+        end_date: 2022-08
+        location: Seattle, WA, USA
+        highlights:
+          - Formally verified the correctness of IP address parsing, a **critical component of AWS IAM security infrastructure**, using Dafny
+          - Pinpointed and overcame Dafny's bitvector reasoning limitations for **robust analysis** of IP address parsing
+          - Engineered a **Dafny-to-Java compiler** to generate idiomatic and efficient code for arithmetic operations
+          - Integrated Checker Framework into the compiler to provide **static safety guarantees** for future Java development
+    education:
+      - institution: Purdue University
+        area: Computer Science
+        degree: PhD
+        start_date: 2020-08
+        end_date: present
+        location: West Lafayette, IN, USA
+        highlights:
+          - "Thesis: Trace-Guided Reasoning of Functional Programs | Advisor: Dr. Suresh Jagannathan"
+      - institution: University of Michigan
+        area: Computer Science
+        degree: BS
+        start_date: 2018-08
+        end_date: 2020-05
+        location: Ann Arbor, MI, USA
+      - institution: Shanghai Jiao Tong University
+        area: Electrical and Computer Engineering
+        degree: BS
+        start_date: 2016-09
+        end_date: 2020-05
+        location: Shanghai, China
+    publications:
+      - title: "[EXVERUS: Verus Proof Repair via Counterexample Reasoning](https://arxiv.org/abs/2603.25810)"
+        authors:
+          - Jun Yang
+          - Yuechun Sun
+          - Yi Wu
+          - Rodrigo Caridad
+          - Yongwei Yuan
+          - Jianan Yao
+          - Shan Lu
+          - Kexin Pei
+        date: "ICML'26"
+      - title: "[Formally Verified Cloud-Scale Authorization](https://doi.org/10.1109/ICSE55347.2025.00166)"
+        authors:
+          - Aleks Chakarov et al. *Contributed to the verification infrastructure and idiomatic efficient compilation to Java*
+        date: "ICSE'25"
+      - title: "[Derivative-Guided Symbolic Execution](https://doi.org/10.1145/3704886)"
+        authors:
+          - Yongwei Yuan
+          - Zhe Zhou
+          - Julia Belyakova
+          - Suresh Jagannathan
+        date: "POPL'25"
+      - title: "[Consolidating Smart Contracts with Behavioral Contracts](https://doi.org/10.1145/3656416)"
+        authors:
+          - Guannan Wei
+          - Danning Xie
+          - Wuqi Zhang
+          - Yongwei Yuan
+          - Zhuo Zhang
+        date: "PLDI'24"
+      - title: "[Live Pattern Matching with Typed Holes](https://doi.org/10.1145/3586048)"
+        authors:
+          - Yongwei Yuan
+          - Scott Guest
+          - Eric Griffis
+          - Hannah Potter
+          - David Moon
+          - Cyrus Omar
+        date: "OOPSLA'23"
+      - title: "[Trace-Guided Inductive Synthesis of Recursive Functional Programs](https://doi.org/10.1145/3591255)"
+        authors:
+          - Yongwei Yuan
+          - Arjun Radhakrishna
+          - Roopsha Samanta
+        date: "PLDI'23"
+    honors and awards:
+      - bullet: "**ICSE 2025 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: "**OOPSLA 2023 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: "**PLDI 2023 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: Merit Recognition Award 2024, Purdue University
+    services:
+      - bullet: PLDI 2024 Artifact Evaluation Committee
+      - bullet: PLDI 2025 Artifact Evaluation Committee
+      - bullet: OOPSLA 2025 Artifact Evaluation Committee
+    skills:
+      - label: Programming
+        details: OCaml | C / C++ | F# | Java | Scala | Haskell | Python | TypeScript
+      - label: Formal Methods
+        details: Dafny | Z3 | Coq | Lean | LLVM
+design:
+  theme: engineeringclassic
+  page:
+    size: us-letter
+    top_margin: 0.5in
+    bottom_margin: 0.3in
+    left_margin: 0.5in
+    right_margin: 0.5in
+  typography:
+    font_size:
+      body: 9pt
+  colors:
+    links: rgb(0, 0, 0)
+  entries:
+    date_and_location_width: 3.4cm
+locale:
+  language: english
+settings:
+  bold_keywords:
+    - Yongwei Yuan

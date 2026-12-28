@@ -42,7 +42,7 @@ cv:
         location: Seattle, WA, USA
         highlights:
           - Prototyped an **agent-driven compiler** for AWS Trainium that replaces compiler heuristics for sharding, buffer allocation, and instruction scheduling with an **explicit, agent-editable plan** and a deterministic lowering, so agents can tune those decisions from on-device profiles
-          - Exploring **collective-communication** optimization approaches with the inference team — tensor-parallel within a device, expert-parallel across devices — for MoE inference on Trainium
+          - Co-designing compiler and runtime support for **in-kernel collective communication** on Trainium — collectives issued from within NKI kernels, built for both programmability and performance
           - Compiler engineer on the **Neuron Kernel Interface (NKI)**, the kernel programming stack for AWS Trainium
       - company: Automated Reasoning Group @Amazon
         position: Applied Scientist Intern

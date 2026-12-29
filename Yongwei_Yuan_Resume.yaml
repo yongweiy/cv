@@ -119,7 +119,7 @@ cv:
       - label: Formal Methods
         details: Dafny | Z3 | Coq | Lean | LLVM
       - label: ML Systems
-        details: NKI | Trainium | Collective Communication | Kernel Performance Analysis
+        details: NKI | Trainium | MLIR | Collective Communication | Kernel Performance Analysis
 design:
   theme: engineeringclassic
   page:

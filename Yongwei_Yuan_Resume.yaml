@@ -1,7 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.7/schema.json
 cv:
   name: Yongwei Yuan
-  headline: "Publications cited 100+ times (Google Scholar)"
   email: victoryuan1998@gmail.com
   website: https://yongweiy.github.io
   social_networks:
@@ -10,30 +9,6 @@ cv:
     - network: GitHub
       username: yongweiy
   sections:
-    education:
-      - institution: Purdue University
-        area: Computer Science
-        degree: PhD Candidate (ABD)
-        start_date: 2020-08
-        end_date: present
-        location: West Lafayette, IN, USA
-        highlights:
-          - "Thesis in preparation: Trace-Guided Reasoning of Functional Programs"
-          - "Selected Courses: Compiling and Programming Systems (built *end-to-end compiler* for MiniScala), Neurosymbolic Program Synthesis"
-      - institution: University of Michigan
-        area: Computer Science
-        degree: BS
-        start_date: 2018-08
-        end_date: 2020-05
-        location: Ann Arbor, MI, USA
-        highlights:
-          - "Selected Courses: Operating System, Introduction to Machine Learning, Conversational Artificial Intelligence"
-      - institution: Shanghai Jiao Tong University
-        area: Electrical and Computer Engineering
-        degree: BS
-        start_date: 2016-09
-        end_date: 2020-05
-        location: Shanghai, China
     experience:
       - company: Annapurna Labs @Amazon
         position: Compiler Engineer
@@ -41,9 +16,9 @@ cv:
         end_date: present
         location: Seattle, WA, USA
         highlights:
-          - Prototyped an **agent-driven compiler** for AWS Trainium that replaces compiler heuristics for sharding, buffer allocation, and instruction scheduling with an **explicit, agent-editable plan** and a deterministic lowering, so agents can tune those decisions from on-device profiles
+          - Work across the **NKI compiler stack**, from the front end to the **MLIR back end**
           - Co-designing compiler and runtime support for **in-kernel collective communication** on Trainium — collectives issued from within NKI kernels, built for both programmability and performance
-          - Compiler engineer on the **Neuron Kernel Interface (NKI)**, the kernel programming stack for AWS Trainium
+          - Prototyping **agent-driven compiler optimization** for AWS Trainium, using on-device profiles to guide sharding, buffer allocation, and instruction scheduling
       - company: Automated Reasoning Group @Amazon
         position: Applied Scientist Intern
         start_date: 2023-05
@@ -107,12 +82,6 @@ cv:
           - Arjun Radhakrishna
           - Roopsha Samanta
         date: "PLDI'23"
-    honors and awards:
-      - bullet: "**ICSE 2025 Distinguished Paper Award**, ACM SIGPLAN"
-      - bullet: Merit Recognition Award 2024, Purdue University
-      - bullet: "**OOPSLA 2023 Distinguished Paper Award**, ACM SIGPLAN"
-      - bullet: "**PLDI 2023 Distinguished Paper Award**, ACM SIGPLAN"
-      - bullet: Honorable Mention, Mathematical Contest in Modeling 2017
     skills:
       - label: Programming
         details: OCaml | C / C++ | F# | Java | Scala | Haskell | Python | TypeScript
@@ -120,6 +89,33 @@ cv:
         details: Dafny | Z3 | Coq | Lean | LLVM
       - label: ML Systems
         details: NKI | Trainium | MLIR | Collective Communication | Kernel Performance Analysis
+    education:
+      - institution: Purdue University
+        area: Computer Science
+        degree: PhD Candidate (ABD)
+        start_date: 2020-08
+        end_date: present
+        location: West Lafayette, IN, USA
+        highlights:
+          - "Thesis in preparation: Trace-Guided Reasoning of Functional Programs"
+      - institution: University of Michigan
+        area: Computer Science
+        degree: BS
+        start_date: 2018-08
+        end_date: 2020-05
+        location: Ann Arbor, MI, USA
+      - institution: Shanghai Jiao Tong University
+        area: Electrical and Computer Engineering
+        degree: BS
+        start_date: 2016-09
+        end_date: 2020-05
+        location: Shanghai, China
+    honors and awards:
+      - bullet: "**ICSE 2025 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: Merit Recognition Award 2024, Purdue University
+      - bullet: "**OOPSLA 2023 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: "**PLDI 2023 Distinguished Paper Award**, ACM SIGPLAN"
+      - bullet: Honorable Mention, Mathematical Contest in Modeling 2017
 design:
   theme: engineeringclassic
   page:

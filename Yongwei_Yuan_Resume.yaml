@@ -18,7 +18,7 @@ cv:
         highlights:
           - Work across the **NKI compiler stack**, from the front end to the **MLIR back end**
           - Co-designing compiler and runtime support for **in-kernel collective communication** on Trainium — collectives issued from within NKI kernels, built for both programmability and performance
-          - Prototyping **agent-driven compiler optimization** for AWS Trainium, using on-device profiles to guide sharding, buffer allocation, and instruction scheduling
+          - Prototyping an **agent-driven compiler** for AWS Trainium — agents tune sharding, buffer allocation, and instruction scheduling decisions from on-device profiles, with a deterministic lowering underneath
       - company: Automated Reasoning Group @Amazon
         position: Applied Scientist Intern
         start_date: 2023-05
